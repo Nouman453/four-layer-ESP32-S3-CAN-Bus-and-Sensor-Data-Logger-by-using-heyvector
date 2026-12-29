@@ -1,0 +1,5 @@
+(version 1)
+# GCT's own land pattern for USB4105 (drawing USB4105 rev B4) puts the outer pads 0.19 mm from the locating-peg holes.
+(rule "USB4105 locating pegs as drawn by GCT"
+  (constraint hole_clearance (min 0.18mm))
+  (condition "A.memberOfFootprint('J2') && B.memberOfFootprint('J2')"))
